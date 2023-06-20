@@ -13,3 +13,6 @@
 # 기타
 noop
 Promise.race
+
+# vi.fn() & jest.fn()
+mock & spy 둘다
