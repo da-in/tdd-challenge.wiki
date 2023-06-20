@@ -16,3 +16,6 @@ Promise.race
 
 # vi.fn() & jest.fn()
 mock & spy 둘다
+
+toMatchInlineSnapshot : 처음에는 자동으로 생성해주고, 값이 입력되어있을 때에는 toBe 동작한다.
+toHaveBeenCalled : mock fn 호출 여부
