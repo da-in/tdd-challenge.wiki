@@ -16,6 +16,7 @@ Welcome to the tdd-challenge wiki!
 ### 2023-09-14 (52p ~ 112p)
 
 - 이세명  
+   - TDD란 조종해나가는 과정이다!
 - 정다현  
 - 최다인  
 - 한지원  
