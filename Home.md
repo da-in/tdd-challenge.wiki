@@ -22,4 +22,5 @@ Welcome to the tdd-challenge wiki!
    - TDD란 조종해나가는 과정이다!
 - 정다현  
 - 최다인  
+   - 삼각측량 전략 굳
 - 한지원  
