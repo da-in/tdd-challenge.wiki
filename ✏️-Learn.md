@@ -21,7 +21,7 @@ expect(...).toMatchSnapshot();
 ```
 
 ### UI Snapshot Test 예시
-```
+```js
 it('renders correctly', () => {
   const tree = renderer
     .create(<Link page="http://www.facebook.com">Facebook</Link>)
