@@ -20,7 +20,7 @@ expect(sum(1,2)).toMatchInlineSnapshot(`3`); // 실행 후
 expect(...).toMatchSnapshot();
 ```
 
-### UI Snapshot Test 예시
+### UI snapshot test 예시
 ```js
 it('renders correctly', () => {
   const tree = renderer
